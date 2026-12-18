@@ -75,6 +75,11 @@ Please submit a pull request if you have corrections or know about any other unf
 * These packages exist in a state of permanent insecurity because they don't keep up with the ~6-week browser update cycle.  (e.g. take any one of the many WebKit security bugs fixed after the last release of these packages, which could be a ~year old.)
 
 
+## orjson
+
+orjson can misparse carefully crafted inputs due to its specific caching mechanisms etc. Communication with the maintainer was unsuccessful. A fixed fork is available and mentioned in the [Blog post by Trail of Bits](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/). The fixed fork will be maintained for 6 months, and possibly longer if someone opts to maintain it afterwards. Also [mentioned on discuss.python.org](https://discuss.python.org/t/critical-unpatched-vulnerabilities-in-orjson/110563)
+
+
 ## Windows
 
 * [Windows Defender's malware emulator is unsandboxed and runs with SYSTEM privileges](https://opencfp.immunityinc.com/talks/160/)
